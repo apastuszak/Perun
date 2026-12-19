@@ -4,8 +4,53 @@
 <dict>
 	<key>Alpha</key>
 	<dict>
+		<key>Alphatonos</key>
+		<integer>0</integer>
 		<key>nu</key>
 		<integer>-25</integer>
+	</dict>
+	<key>Alphatonos</key>
+	<dict>
+		<key>Alpha</key>
+		<integer>0</integer>
+		<key>Alphatonos</key>
+		<integer>40</integer>
+		<key>Chi</key>
+		<integer>0</integer>
+		<key>Lambda</key>
+		<integer>0</integer>
+		<key>lambda</key>
+		<integer>0</integer>
+		<key>uni0394</key>
+		<integer>0</integer>
+	</dict>
+	<key>Chi</key>
+	<dict>
+		<key>Alphatonos</key>
+		<integer>0</integer>
+	</dict>
+	<key>Gamma</key>
+	<dict>
+		<key>Epsilontonos</key>
+		<integer>0</integer>
+		<key>Etatonos</key>
+		<integer>0</integer>
+		<key>iotadieresis</key>
+		<integer>0</integer>
+		<key>iotadieresistonos</key>
+		<integer>0</integer>
+		<key>iotatonos</key>
+		<integer>-90</integer>
+	</dict>
+	<key>Kappa</key>
+	<dict>
+		<key>Alphatonos</key>
+		<integer>0</integer>
+	</dict>
+	<key>Lambda</key>
+	<dict>
+		<key>Alphatonos</key>
+		<integer>0</integer>
 	</dict>
 	<key>Lcaron</key>
 	<dict>
@@ -24,6 +69,27 @@
 		<key>public.kern2.kern_UC_lat_Y</key>
 		<integer>-110</integer>
 	</dict>
+	<key>Psi</key>
+	<dict>
+		<key>Epsilontonos</key>
+		<integer>0</integer>
+		<key>Etatonos</key>
+		<integer>0</integer>
+		<key>Iotatonos</key>
+		<integer>0</integer>
+		<key>Tau</key>
+		<integer>0</integer>
+		<key>Upsilon</key>
+		<integer>0</integer>
+		<key>Upsilondieresis</key>
+		<integer>0</integer>
+		<key>Upsilontonos</key>
+		<integer>0</integer>
+		<key>iotadieresis</key>
+		<integer>0</integer>
+		<key>iotadieresistonos</key>
+		<integer>0</integer>
+	</dict>
 	<key>Q</key>
 	<dict>
 		<key>public.kern2.kern_UC_lat_T</key>
@@ -32,6 +98,43 @@
 		<integer>-20</integer>
 		<key>public.kern2.kern_UC_lat_Y</key>
 		<integer>-60</integer>
+	</dict>
+	<key>Rho</key>
+	<dict>
+		<key>Epsilontonos</key>
+		<integer>0</integer>
+	</dict>
+	<key>Tau</key>
+	<dict>
+		<key>Epsilontonos</key>
+		<integer>0</integer>
+		<key>Etatonos</key>
+		<integer>0</integer>
+		<key>iotadieresis</key>
+		<integer>0</integer>
+		<key>iotadieresistonos</key>
+		<integer>0</integer>
+		<key>iotatonos</key>
+		<integer>-90</integer>
+	</dict>
+	<key>Upsilon</key>
+	<dict>
+		<key>Epsilontonos</key>
+		<integer>0</integer>
+		<key>iotadieresis</key>
+		<integer>0</integer>
+		<key>iotadieresistonos</key>
+		<integer>0</integer>
+	</dict>
+	<key>Upsilondieresis</key>
+	<dict>
+		<key>Epsilontonos</key>
+		<integer>0</integer>
+	</dict>
+	<key>Upsilontonos</key>
+	<dict>
+		<key>Epsilontonos</key>
+		<integer>0</integer>
 	</dict>
 	<key>Z</key>
 	<dict>
@@ -53,20 +156,34 @@
 		<key>Q</key>
 		<integer>-50</integer>
 	</dict>
+	<key>alpha</key>
+	<dict>
+		<key>lambda</key>
+		<integer>0</integer>
+	</dict>
+	<key>alphatonos</key>
+	<dict>
+		<key>lambda</key>
+		<integer>0</integer>
+	</dict>
 	<key>chi</key>
 	<dict>
-		<key>omicron</key>
-		<integer>-63</integer>
+		<key>chi</key>
+		<integer>0</integer>
+		<key>quotedblbase</key>
+		<integer>0</integer>
+		<key>semicolon</key>
+		<integer>0</integer>
+	</dict>
+	<key>colon</key>
+	<dict>
+		<key>Epsilontonos</key>
+		<integer>0</integer>
 	</dict>
 	<key>endash</key>
 	<dict>
 		<key>lslash</key>
 		<integer>0</integer>
-	</dict>
-	<key>epsilontonos</key>
-	<dict>
-		<key>chi</key>
-		<integer>-63</integer>
 	</dict>
 	<key>gamma</key>
 	<dict>
@@ -108,6 +225,89 @@
 		<integer>15</integer>
 		<key>y</key>
 		<integer>25</integer>
+	</dict>
+	<key>public.kern1.LC_bgr_el_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_bgr_che</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-20</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-15</integer>
+		<key>public.kern2.kern_LC_bgr_hard</key>
+		<integer>-55</integer>
+		<key>public.kern2.kern_LC_bgr_u</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_LC_cyr_o</key>
+		<integer>-15</integer>
+	</dict>
+	<key>public.kern1.LC_bgr_ge_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-10</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-10</integer>
+		<key>public.kern2.kern_LC_cyr_o</key>
+		<integer>-10</integer>
+	</dict>
+	<key>public.kern1.LC_bgr_ka_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_LC_cyr_o</key>
+		<integer>-30</integer>
+	</dict>
+	<key>public.kern1.LC_bgr_o_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_bgr_el</key>
+		<integer>-10</integer>
+		<key>public.kern2.kern_LC_bgr_zhe</key>
+		<integer>-30</integer>
+		<key>public.kern2.kern_LC_cyr_ha</key>
+		<integer>-15</integer>
+	</dict>
+	<key>public.kern1.LC_bgr_soft_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_bgr_che</key>
+		<integer>-20</integer>
+		<key>public.kern2.kern_LC_bgr_hard</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_LC_bgr_u</key>
+		<integer>-30</integer>
+		<key>public.kern2.kern_PN_quote</key>
+		<integer>-55</integer>
+		<key>public.kern2.kern_PN_quoteleft</key>
+		<integer>-60</integer>
+		<key>public.kern2.kern_PN_quoteright</key>
+		<integer>-60</integer>
+	</dict>
+	<key>public.kern1.LC_bgr_u_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-10</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-10</integer>
+		<key>public.kern2.kern_LC_bgr_el</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_LC_cyr_a</key>
+		<integer>-15</integer>
+		<key>public.kern2.kern_LC_cyr_o</key>
+		<integer>-10</integer>
+		<key>public.kern2.kern_LC_cyr_ya</key>
+		<integer>-5</integer>
+		<key>public.kern2.kern_PN_period</key>
+		<integer>-65</integer>
+	</dict>
+	<key>public.kern1.LC_bgr_zhe_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_LC_cyr_o</key>
+		<integer>-30</integer>
 	</dict>
 	<key>public.kern1.LC_cyr_a_kern</key>
 	<dict>
@@ -169,6 +369,10 @@
 	</dict>
 	<key>public.kern1.LC_cyr_ha_kern</key>
 	<dict>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-25</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-20</integer>
 		<key>public.kern2.kern_LC_cyr_e</key>
 		<integer>-25</integer>
 		<key>public.kern2.kern_LC_cyr_ef</key>
@@ -189,6 +393,10 @@
 	</dict>
 	<key>public.kern1.LC_cyr_o_kern</key>
 	<dict>
+		<key>public.kern2.kern_LC_bgr_el</key>
+		<integer>-10</integer>
+		<key>public.kern2.kern_LC_bgr_zhe</key>
+		<integer>-20</integer>
 		<key>public.kern2.kern_LC_cyr_el</key>
 		<integer>-10</integer>
 		<key>public.kern2.kern_LC_cyr_ha</key>
@@ -282,6 +490,81 @@
 		<integer>-30</integer>
 		<key>public.kern2.kern_PN_hyphen</key>
 		<integer>-35</integer>
+	</dict>
+	<key>public.kern1.LC_grk_ch_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_grk_de</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_LC_grk_o</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_LC_grk_om</key>
+		<integer>-35</integer>
+	</dict>
+	<key>public.kern1.LC_grk_ga_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_grk_de</key>
+		<integer>-20</integer>
+		<key>public.kern2.kern_LC_grk_la</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_LC_grk_o</key>
+		<integer>-15</integer>
+		<key>public.kern2.kern_PN_period</key>
+		<integer>-70</integer>
+	</dict>
+	<key>public.kern1.LC_grk_ka_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_grk_de</key>
+		<integer>-25</integer>
+		<key>public.kern2.kern_LC_grk_o</key>
+		<integer>-20</integer>
+		<key>public.kern2.kern_LC_grk_om</key>
+		<integer>-20</integer>
+	</dict>
+	<key>public.kern1.LC_grk_la_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_grk_ch</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_LC_grk_ga</key>
+		<integer>-55</integer>
+		<key>public.kern2.kern_LC_grk_o</key>
+		<integer>-25</integer>
+		<key>public.kern2.kern_LC_grk_ta</key>
+		<integer>-65</integer>
+	</dict>
+	<key>public.kern1.LC_grk_o_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_grk_ch</key>
+		<integer>-25</integer>
+		<key>public.kern2.kern_LC_grk_ga</key>
+		<integer>-15</integer>
+		<key>public.kern2.kern_LC_grk_ta</key>
+		<integer>-35</integer>
+	</dict>
+	<key>public.kern1.LC_grk_ta_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_grk_de</key>
+		<integer>-65</integer>
+		<key>public.kern2.kern_LC_grk_ep</key>
+		<integer>-60</integer>
+		<key>public.kern2.kern_LC_grk_la</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_LC_grk_o</key>
+		<integer>-55</integer>
+		<key>public.kern2.kern_LC_grk_om</key>
+		<integer>-55</integer>
+		<key>public.kern2.kern_PN_period</key>
+		<integer>-45</integer>
+	</dict>
+	<key>public.kern1.LC_grk_ze_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_grk_ga</key>
+		<integer>-55</integer>
+		<key>public.kern2.kern_LC_grk_o</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_LC_grk_om</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_LC_grk_ta</key>
+		<integer>-55</integer>
 	</dict>
 	<key>public.kern1.LC_lat_e_kern</key>
 	<dict>
@@ -488,6 +771,8 @@
 		<integer>-40</integer>
 		<key>public.kern2.kern_PN_endash</key>
 		<integer>0</integer>
+		<key>public.kern2.kern_UC_bgr_El</key>
+		<integer>-25</integer>
 		<key>public.kern2.kern_UC_cyr_A</key>
 		<integer>-30</integer>
 		<key>public.kern2.kern_UC_cyr_El</key>
@@ -500,6 +785,10 @@
 		<integer>-55</integer>
 		<key>public.kern2.kern_UC_cyr_Zhe</key>
 		<integer>-50</integer>
+		<key>public.kern2.kern_UC_grk_Ta</key>
+		<integer>-110</integer>
+		<key>public.kern2.kern_UC_grk_Up</key>
+		<integer>-105</integer>
 		<key>public.kern2.kern_UC_lat_J</key>
 		<integer>-70</integer>
 		<key>public.kern2.kern_UC_lat_T</key>
@@ -519,6 +808,10 @@
 		<integer>-70</integer>
 		<key>public.kern2.kern_UC_cyr_U</key>
 		<integer>-30</integer>
+		<key>public.kern2.kern_UC_grk_Ta</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_UC_grk_Up</key>
+		<integer>-55</integer>
 		<key>public.kern2.kern_UC_lat_T</key>
 		<integer>-70</integer>
 		<key>public.kern2.kern_UC_lat_V</key>
@@ -542,6 +835,10 @@
 		<integer>-70</integer>
 		<key>public.kern2.kern_UC_cyr_Zhe</key>
 		<integer>-55</integer>
+		<key>public.kern2.kern_UC_grk_Ta</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_UC_grk_Up</key>
+		<integer>-70</integer>
 		<key>public.kern2.kern_UC_lat_J</key>
 		<integer>-15</integer>
 		<key>public.kern2.kern_UC_lat_T</key>
@@ -577,6 +874,8 @@
 		<integer>-30</integer>
 		<key>public.kern2.kern_LC_lat_z</key>
 		<integer>-40</integer>
+		<key>public.kern2.kern_UC_bgr_El</key>
+		<integer>-25</integer>
 		<key>public.kern2.kern_UC_cyr_A</key>
 		<integer>-30</integer>
 		<key>public.kern2.kern_UC_cyr_El</key>
@@ -589,6 +888,10 @@
 		<integer>-70</integer>
 		<key>public.kern2.kern_UC_cyr_Zhe</key>
 		<integer>-45</integer>
+		<key>public.kern2.kern_UC_grk_Ta</key>
+		<integer>-110</integer>
+		<key>public.kern2.kern_UC_grk_Up</key>
+		<integer>-110</integer>
 		<key>public.kern2.kern_UC_lat_T</key>
 		<integer>-70</integer>
 		<key>public.kern2.kern_UC_lat_V</key>
@@ -602,6 +905,12 @@
 	</dict>
 	<key>public.kern1.PN_period_kern</key>
 	<dict>
+		<key>public.kern2.kern_LC_bgr_che</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_LC_bgr_hard</key>
+		<integer>-60</integer>
+		<key>public.kern2.kern_LC_bgr_u</key>
+		<integer>-55</integer>
 		<key>public.kern2.kern_LC_cyr_che</key>
 		<integer>-50</integer>
 		<key>public.kern2.kern_LC_cyr_hard</key>
@@ -610,6 +919,10 @@
 		<integer>-60</integer>
 		<key>public.kern2.kern_LC_cyr_u</key>
 		<integer>-55</integer>
+		<key>public.kern2.kern_LC_grk_ga</key>
+		<integer>-60</integer>
+		<key>public.kern2.kern_LC_grk_ta</key>
+		<integer>-60</integer>
 		<key>public.kern2.kern_LC_lat_t</key>
 		<integer>-30</integer>
 		<key>public.kern2.kern_LC_lat_v</key>
@@ -634,6 +947,12 @@
 		<integer>-100</integer>
 		<key>public.kern2.kern_UC_cyr_U</key>
 		<integer>-35</integer>
+		<key>public.kern2.kern_UC_grk_Ps</key>
+		<integer>-100</integer>
+		<key>public.kern2.kern_UC_grk_Ta</key>
+		<integer>-100</integer>
+		<key>public.kern2.kern_UC_grk_Up</key>
+		<integer>-100</integer>
 		<key>public.kern2.kern_UC_lat_T</key>
 		<integer>-100</integer>
 		<key>public.kern2.kern_UC_lat_V</key>
@@ -647,12 +966,18 @@
 	<dict>
 		<key>public.kern2.kern_PN_period</key>
 		<integer>-90</integer>
+		<key>public.kern2.kern_UC_bgr_De</key>
+		<integer>-95</integer>
+		<key>public.kern2.kern_UC_bgr_El</key>
+		<integer>-70</integer>
 		<key>public.kern2.kern_UC_cyr_A</key>
 		<integer>-85</integer>
 		<key>public.kern2.kern_UC_cyr_De</key>
 		<integer>-95</integer>
 		<key>public.kern2.kern_UC_cyr_El</key>
 		<integer>-60</integer>
+		<key>public.kern2.kern_UC_grk_Al</key>
+		<integer>-85</integer>
 		<key>public.kern2.kern_UC_lat_A</key>
 		<integer>-85</integer>
 		<key>public.kern2.kern_UC_lat_J</key>
@@ -688,12 +1013,18 @@
 		<integer>-35</integer>
 		<key>public.kern2.kern_PN_period</key>
 		<integer>-90</integer>
+		<key>public.kern2.kern_UC_bgr_De</key>
+		<integer>-110</integer>
+		<key>public.kern2.kern_UC_bgr_El</key>
+		<integer>-105</integer>
 		<key>public.kern2.kern_UC_cyr_A</key>
 		<integer>-110</integer>
 		<key>public.kern2.kern_UC_cyr_De</key>
 		<integer>-90</integer>
 		<key>public.kern2.kern_UC_cyr_El</key>
 		<integer>-50</integer>
+		<key>public.kern2.kern_UC_grk_Al</key>
+		<integer>-110</integer>
 		<key>public.kern2.kern_UC_lat_A</key>
 		<integer>-110</integer>
 		<key>public.kern2.kern_UC_lat_J</key>
@@ -710,6 +1041,10 @@
 		<key>public.kern2.kern_LC_cyr_el</key>
 		<integer>-55</integer>
 		<key>public.kern2.kern_LC_cyr_o</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_LC_grk_de</key>
+		<integer>-5</integer>
+		<key>public.kern2.kern_LC_grk_o</key>
 		<integer>-50</integer>
 		<key>public.kern2.kern_LC_lat_a</key>
 		<integer>-50</integer>
@@ -729,12 +1064,18 @@
 		<integer>-45</integer>
 		<key>public.kern2.kern_PN_period</key>
 		<integer>-90</integer>
+		<key>public.kern2.kern_UC_bgr_De</key>
+		<integer>-110</integer>
+		<key>public.kern2.kern_UC_bgr_El</key>
+		<integer>-105</integer>
 		<key>public.kern2.kern_UC_cyr_A</key>
 		<integer>-110</integer>
 		<key>public.kern2.kern_UC_cyr_De</key>
 		<integer>-90</integer>
 		<key>public.kern2.kern_UC_cyr_El</key>
 		<integer>-50</integer>
+		<key>public.kern2.kern_UC_grk_Al</key>
+		<integer>-110</integer>
 		<key>public.kern2.kern_UC_lat_A</key>
 		<integer>-110</integer>
 		<key>public.kern2.kern_UC_lat_J</key>
@@ -742,8 +1083,120 @@
 		<key>uni0205</key>
 		<integer>-55</integer>
 	</dict>
+	<key>public.kern1.UC_bgr_De_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_bgr_che</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-25</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_LC_bgr_hard</key>
+		<integer>-60</integer>
+		<key>public.kern2.kern_LC_bgr_u</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_LC_cyr_o</key>
+		<integer>-20</integer>
+		<key>public.kern2.kern_UC_bgr_Ef</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_UC_cyr_Che</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_UC_cyr_Hard</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_UC_cyr_O</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_UC_cyr_Te</key>
+		<integer>-80</integer>
+		<key>public.kern2.kern_UC_cyr_U</key>
+		<integer>-35</integer>
+	</dict>
+	<key>public.kern1.UC_bgr_Ef_kern</key>
+	<dict>
+		<key>public.kern2.kern_UC_bgr_De</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_UC_bgr_El</key>
+		<integer>-30</integer>
+		<key>public.kern2.kern_UC_cyr_A</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_UC_cyr_Ha</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_UC_cyr_Te</key>
+		<integer>-65</integer>
+		<key>public.kern2.kern_UC_cyr_U</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_UC_cyr_Zhe</key>
+		<integer>-50</integer>
+	</dict>
+	<key>public.kern1.UC_bgr_El_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_bgr_che</key>
+		<integer>-30</integer>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-10</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-20</integer>
+		<key>public.kern2.kern_LC_bgr_hard</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_LC_bgr_u</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_LC_cyr_o</key>
+		<integer>-10</integer>
+		<key>public.kern2.kern_PN_quote</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_PN_quoteleft</key>
+		<integer>-65</integer>
+		<key>public.kern2.kern_PN_quoteright</key>
+		<integer>-65</integer>
+		<key>public.kern2.kern_UC_bgr_Ef</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_UC_cyr_Che</key>
+		<integer>-55</integer>
+		<key>public.kern2.kern_UC_cyr_Hard</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_UC_cyr_O</key>
+		<integer>-30</integer>
+		<key>public.kern2.kern_UC_cyr_Te</key>
+		<integer>-80</integer>
+		<key>public.kern2.kern_UC_cyr_U</key>
+		<integer>-40</integer>
+	</dict>
+	<key>public.kern1.UC_bgr_Ka_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_bgr_che</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_LC_bgr_hard</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_LC_bgr_u</key>
+		<integer>-65</integer>
+		<key>public.kern2.kern_LC_cyr_o</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_UC_bgr_Ef</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_UC_cyr_Che</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_UC_cyr_E</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_UC_cyr_O</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_UC_cyr_Ze</key>
+		<integer>-35</integer>
+	</dict>
 	<key>public.kern1.UC_cyr_A_kern</key>
 	<dict>
+		<key>public.kern2.kern_LC_bgr_che</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-15</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-25</integer>
+		<key>public.kern2.kern_LC_bgr_hard</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_LC_bgr_u</key>
+		<integer>-40</integer>
 		<key>public.kern2.kern_LC_cyr_che</key>
 		<integer>-40</integer>
 		<key>public.kern2.kern_LC_cyr_e</key>
@@ -770,6 +1223,8 @@
 		<integer>-80</integer>
 		<key>public.kern2.kern_PN_quoteright</key>
 		<integer>-80</integer>
+		<key>public.kern2.kern_UC_bgr_Ef</key>
+		<integer>-45</integer>
 		<key>public.kern2.kern_UC_cyr_Che</key>
 		<integer>-70</integer>
 		<key>public.kern2.kern_UC_cyr_E</key>
@@ -825,6 +1280,10 @@
 	<dict>
 		<key>public.kern2.kern_PN_period</key>
 		<integer>-35</integer>
+		<key>public.kern2.kern_UC_bgr_De</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_UC_bgr_El</key>
+		<integer>-30</integer>
 		<key>public.kern2.kern_UC_cyr_A</key>
 		<integer>-35</integer>
 		<key>public.kern2.kern_UC_cyr_De</key>
@@ -842,6 +1301,14 @@
 	</dict>
 	<key>public.kern1.UC_cyr_Er_kern</key>
 	<dict>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-30</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_LC_bgr_el</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_LC_bgr_ge</key>
+		<integer>-25</integer>
 		<key>public.kern2.kern_LC_cyr_a</key>
 		<integer>-30</integer>
 		<key>public.kern2.kern_LC_cyr_de</key>
@@ -858,6 +1325,10 @@
 		<integer>-15</integer>
 		<key>public.kern2.kern_PN_period</key>
 		<integer>-110</integer>
+		<key>public.kern2.kern_UC_bgr_De</key>
+		<integer>-85</integer>
+		<key>public.kern2.kern_UC_bgr_El</key>
+		<integer>-70</integer>
 		<key>public.kern2.kern_UC_cyr_A</key>
 		<integer>-85</integer>
 		<key>public.kern2.kern_UC_cyr_De</key>
@@ -871,6 +1342,26 @@
 	</dict>
 	<key>public.kern1.UC_cyr_Ge_kern</key>
 	<dict>
+		<key>public.kern2.kern_LC_bgr_che</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_el</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_en</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_ge</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_hard</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_u</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_ze</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_zhe</key>
+		<integer>-90</integer>
 		<key>public.kern2.kern_LC_cyr_a</key>
 		<integer>-90</integer>
 		<key>public.kern2.kern_LC_cyr_che</key>
@@ -915,6 +1406,12 @@
 		<integer>-110</integer>
 		<key>public.kern2.kern_PN_period</key>
 		<integer>-110</integer>
+		<key>public.kern2.kern_UC_bgr_De</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_UC_bgr_Ef</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_UC_bgr_El</key>
+		<integer>-75</integer>
 		<key>public.kern2.kern_UC_cyr_A</key>
 		<integer>-75</integer>
 		<key>public.kern2.kern_UC_cyr_De</key>
@@ -942,6 +1439,16 @@
 	</dict>
 	<key>public.kern1.UC_cyr_Ha_kern</key>
 	<dict>
+		<key>public.kern2.kern_LC_bgr_che</key>
+		<integer>-55</integer>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-30</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_LC_bgr_hard</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_LC_bgr_u</key>
+		<integer>-50</integer>
 		<key>public.kern2.kern_LC_cyr_che</key>
 		<integer>-55</integer>
 		<key>public.kern2.kern_LC_cyr_e</key>
@@ -962,6 +1469,8 @@
 		<integer>-55</integer>
 		<key>public.kern2.kern_PN_hyphen</key>
 		<integer>-45</integer>
+		<key>public.kern2.kern_UC_bgr_Ef</key>
+		<integer>-55</integer>
 		<key>public.kern2.kern_UC_cyr_Che</key>
 		<integer>-20</integer>
 		<key>public.kern2.kern_UC_cyr_E</key>
@@ -977,6 +1486,10 @@
 	<dict>
 		<key>public.kern2.kern_PN_period</key>
 		<integer>-25</integer>
+		<key>public.kern2.kern_UC_bgr_De</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_UC_bgr_El</key>
+		<integer>-20</integer>
 		<key>public.kern2.kern_UC_cyr_A</key>
 		<integer>-25</integer>
 		<key>public.kern2.kern_UC_cyr_De</key>
@@ -994,6 +1507,12 @@
 	</dict>
 	<key>public.kern1.UC_cyr_Soft_kern</key>
 	<dict>
+		<key>public.kern2.kern_LC_bgr_che</key>
+		<integer>-10</integer>
+		<key>public.kern2.kern_LC_bgr_hard</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_LC_bgr_u</key>
+		<integer>-20</integer>
 		<key>public.kern2.kern_LC_cyr_che</key>
 		<integer>-10</integer>
 		<key>public.kern2.kern_LC_cyr_hard</key>
@@ -1021,6 +1540,26 @@
 	</dict>
 	<key>public.kern1.UC_cyr_Te_kern</key>
 	<dict>
+		<key>public.kern2.kern_LC_bgr_che</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_el</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_en</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_ge</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_hard</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_u</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_ze</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_bgr_zhe</key>
+		<integer>-90</integer>
 		<key>public.kern2.kern_LC_cyr_a</key>
 		<integer>-90</integer>
 		<key>public.kern2.kern_LC_cyr_che</key>
@@ -1065,6 +1604,12 @@
 		<integer>-110</integer>
 		<key>public.kern2.kern_PN_period</key>
 		<integer>-110</integer>
+		<key>public.kern2.kern_UC_bgr_De</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_UC_bgr_Ef</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_UC_bgr_El</key>
+		<integer>-75</integer>
 		<key>public.kern2.kern_UC_cyr_A</key>
 		<integer>-75</integer>
 		<key>public.kern2.kern_UC_cyr_De</key>
@@ -1122,6 +1667,26 @@
 	</dict>
 	<key>public.kern1.UC_cyr_U_kern</key>
 	<dict>
+		<key>public.kern2.kern_LC_bgr_che</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-55</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_LC_bgr_el</key>
+		<integer>-85</integer>
+		<key>public.kern2.kern_LC_bgr_en</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_LC_bgr_ge</key>
+		<integer>-60</integer>
+		<key>public.kern2.kern_LC_bgr_hard</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_LC_bgr_u</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_LC_bgr_ze</key>
+		<integer>-65</integer>
+		<key>public.kern2.kern_LC_bgr_zhe</key>
+		<integer>-60</integer>
 		<key>public.kern2.kern_LC_cyr_a</key>
 		<integer>-60</integer>
 		<key>public.kern2.kern_LC_cyr_che</key>
@@ -1166,6 +1731,12 @@
 		<integer>-100</integer>
 		<key>public.kern2.kern_PN_period</key>
 		<integer>-110</integer>
+		<key>public.kern2.kern_UC_bgr_De</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_UC_bgr_Ef</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_UC_bgr_El</key>
+		<integer>-75</integer>
 		<key>public.kern2.kern_UC_cyr_A</key>
 		<integer>-75</integer>
 		<key>public.kern2.kern_UC_cyr_De</key>
@@ -1185,6 +1756,16 @@
 	</dict>
 	<key>public.kern1.UC_cyr_Zhe_kern</key>
 	<dict>
+		<key>public.kern2.kern_LC_bgr_che</key>
+		<integer>-65</integer>
+		<key>public.kern2.kern_LC_bgr_de</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_LC_bgr_ef</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_LC_bgr_hard</key>
+		<integer>-65</integer>
+		<key>public.kern2.kern_LC_bgr_u</key>
+		<integer>-60</integer>
 		<key>public.kern2.kern_LC_cyr_che</key>
 		<integer>-65</integer>
 		<key>public.kern2.kern_LC_cyr_e</key>
@@ -1205,6 +1786,8 @@
 		<integer>-55</integer>
 		<key>public.kern2.kern_PN_hyphen</key>
 		<integer>-45</integer>
+		<key>public.kern2.kern_UC_bgr_Ef</key>
+		<integer>-65</integer>
 		<key>public.kern2.kern_UC_cyr_Che</key>
 		<integer>-45</integer>
 		<key>public.kern2.kern_UC_cyr_E</key>
@@ -1215,6 +1798,274 @@
 		<integer>-55</integer>
 		<key>public.kern2.kern_UC_cyr_Ze</key>
 		<integer>-40</integer>
+	</dict>
+	<key>public.kern1.UC_grk_Al_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_grk_ch</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_LC_grk_ga</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_LC_grk_ta</key>
+		<integer>-65</integer>
+		<key>public.kern2.kern_PN_quote</key>
+		<integer>-85</integer>
+		<key>public.kern2.kern_PN_quoteleft</key>
+		<integer>-80</integer>
+		<key>public.kern2.kern_PN_quoteright</key>
+		<integer>-80</integer>
+		<key>public.kern2.kern_UC_grk_O</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_UC_grk_Ph</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_UC_grk_Ps</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_UC_grk_Ta</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_UC_grk_Up</key>
+		<integer>-80</integer>
+	</dict>
+	<key>public.kern1.UC_grk_Ch_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_grk_de</key>
+		<integer>-20</integer>
+		<key>public.kern2.kern_LC_grk_ga</key>
+		<integer>-60</integer>
+		<key>public.kern2.kern_LC_grk_o</key>
+		<integer>-25</integer>
+		<key>public.kern2.kern_LC_grk_om</key>
+		<integer>-20</integer>
+		<key>public.kern2.kern_LC_grk_ta</key>
+		<integer>-60</integer>
+		<key>public.kern2.kern_PN_endash</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_PN_hyphen</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_UC_grk_O</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_UC_grk_Ph</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_UC_grk_Ps</key>
+		<integer>-20</integer>
+	</dict>
+	<key>public.kern1.UC_grk_Ga_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_grk_ch</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_de</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_LC_grk_ep</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_et</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_ga</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_la</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_LC_grk_o</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_om</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_pi</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_ps</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_st</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_ta</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_up</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_PN_endash</key>
+		<integer>-110</integer>
+		<key>public.kern2.kern_PN_guilleft</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_PN_guilright</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_PN_hyphen</key>
+		<integer>-110</integer>
+		<key>public.kern2.kern_PN_period</key>
+		<integer>-110</integer>
+		<key>public.kern2.kern_UC_grk_Al</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_UC_grk_O</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_UC_grk_Om</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_UC_grk_Ph</key>
+		<integer>-75</integer>
+	</dict>
+	<key>public.kern1.UC_grk_Ka_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_grk_de</key>
+		<integer>-30</integer>
+		<key>public.kern2.kern_LC_grk_ga</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_LC_grk_o</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_LC_grk_om</key>
+		<integer>-25</integer>
+		<key>public.kern2.kern_LC_grk_ta</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_PN_endash</key>
+		<integer>-60</integer>
+		<key>public.kern2.kern_PN_hyphen</key>
+		<integer>-55</integer>
+		<key>public.kern2.kern_UC_grk_O</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_UC_grk_Ph</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_UC_grk_Ps</key>
+		<integer>-35</integer>
+	</dict>
+	<key>public.kern1.UC_grk_O_kern</key>
+	<dict>
+		<key>public.kern2.kern_UC_grk_Al</key>
+		<integer>-25</integer>
+		<key>public.kern2.kern_UC_grk_Ch</key>
+		<integer>-30</integer>
+		<key>public.kern2.kern_UC_grk_Ta</key>
+		<integer>-65</integer>
+		<key>public.kern2.kern_UC_grk_Up</key>
+		<integer>-35</integer>
+	</dict>
+	<key>public.kern1.UC_grk_Om_kern</key>
+	<dict>
+		<key>public.kern2.kern_UC_grk_Ta</key>
+		<integer>-65</integer>
+		<key>public.kern2.kern_UC_grk_Up</key>
+		<integer>-40</integer>
+	</dict>
+	<key>public.kern1.UC_grk_Ph_kern</key>
+	<dict>
+		<key>public.kern2.kern_PN_period</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_UC_grk_Al</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_UC_grk_Ch</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_UC_grk_Ta</key>
+		<integer>-65</integer>
+		<key>public.kern2.kern_UC_grk_Up</key>
+		<integer>-45</integer>
+	</dict>
+	<key>public.kern1.UC_grk_Ps_kern</key>
+	<dict>
+		<key>public.kern2.kern_UC_grk_Al</key>
+		<integer>-70</integer>
+	</dict>
+	<key>public.kern1.UC_grk_Rh_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_grk_de</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_LC_grk_o</key>
+		<integer>-30</integer>
+		<key>public.kern2.kern_PN_period</key>
+		<integer>-110</integer>
+		<key>public.kern2.kern_UC_grk_Al</key>
+		<integer>-85</integer>
+		<key>public.kern2.kern_UC_grk_Ch</key>
+		<integer>-25</integer>
+	</dict>
+	<key>public.kern1.UC_grk_Si_kern</key>
+	<dict>
+		<key>public.kern2.kern_UC_grk_O</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_UC_grk_Ph</key>
+		<integer>-45</integer>
+	</dict>
+	<key>public.kern1.UC_grk_Ta_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_grk_ch</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_de</key>
+		<integer>-35</integer>
+		<key>public.kern2.kern_LC_grk_ep</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_et</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_ga</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_la</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_LC_grk_o</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_om</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_pi</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_ps</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_st</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_ta</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_up</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_PN_endash</key>
+		<integer>-110</integer>
+		<key>public.kern2.kern_PN_guilleft</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_PN_guilright</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_PN_hyphen</key>
+		<integer>-110</integer>
+		<key>public.kern2.kern_PN_period</key>
+		<integer>-110</integer>
+		<key>public.kern2.kern_UC_grk_Al</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_UC_grk_O</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_UC_grk_Om</key>
+		<integer>-75</integer>
+		<key>public.kern2.kern_UC_grk_Ph</key>
+		<integer>-75</integer>
+	</dict>
+	<key>public.kern1.UC_grk_Up_kern</key>
+	<dict>
+		<key>public.kern2.kern_LC_grk_ch</key>
+		<integer>-60</integer>
+		<key>public.kern2.kern_LC_grk_de</key>
+		<integer>-30</integer>
+		<key>public.kern2.kern_LC_grk_ep</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_et</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_LC_grk_ga</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_LC_grk_la</key>
+		<integer>-40</integer>
+		<key>public.kern2.kern_LC_grk_o</key>
+		<integer>-80</integer>
+		<key>public.kern2.kern_LC_grk_om</key>
+		<integer>-85</integer>
+		<key>public.kern2.kern_LC_grk_pi</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_LC_grk_ps</key>
+		<integer>-90</integer>
+		<key>public.kern2.kern_LC_grk_st</key>
+		<integer>-85</integer>
+		<key>public.kern2.kern_LC_grk_ta</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_LC_grk_up</key>
+		<integer>-80</integer>
+		<key>public.kern2.kern_PN_endash</key>
+		<integer>-105</integer>
+		<key>public.kern2.kern_PN_guilleft</key>
+		<integer>-70</integer>
+		<key>public.kern2.kern_PN_guilright</key>
+		<integer>-55</integer>
+		<key>public.kern2.kern_PN_hyphen</key>
+		<integer>-110</integer>
+		<key>public.kern2.kern_PN_period</key>
+		<integer>-110</integer>
+		<key>public.kern2.kern_UC_grk_Al</key>
+		<integer>-80</integer>
+		<key>public.kern2.kern_UC_grk_O</key>
+		<integer>-45</integer>
+		<key>public.kern2.kern_UC_grk_Om</key>
+		<integer>-50</integer>
+		<key>public.kern2.kern_UC_grk_Ph</key>
+		<integer>-55</integer>
 	</dict>
 	<key>public.kern1.UC_lat_A_kern</key>
 	<dict>
@@ -2089,6 +2940,29 @@
 	<dict>
 		<key>semicolon</key>
 		<integer>30</integer>
+	</dict>
+	<key>zeta</key>
+	<dict>
+		<key>chi</key>
+		<integer>0</integer>
+		<key>colon</key>
+		<integer>0</integer>
+		<key>guillemotright</key>
+		<integer>0</integer>
+		<key>guilsinglright</key>
+		<integer>0</integer>
+		<key>iotadieresis</key>
+		<integer>0</integer>
+		<key>iotadieresistonos</key>
+		<integer>0</integer>
+		<key>lambda</key>
+		<integer>0</integer>
+		<key>period</key>
+		<integer>0</integer>
+		<key>quotedblbase</key>
+		<integer>0</integer>
+		<key>semicolon</key>
+		<integer>0</integer>
 	</dict>
 </dict>
 </plist>

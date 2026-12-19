@@ -132,6 +132,36 @@
 		<string>uni044E.loclBGR</string>
 		<string>uni045D.loclBGR</string>
 	</array>
+	<key>public.kern1.LC_bgr_el_kern</key>
+	<array>
+		<string>uni043B.loclBGR</string>
+	</array>
+	<key>public.kern1.LC_bgr_ge_kern</key>
+	<array>
+		<string>uni0433.loclBGR</string>
+	</array>
+	<key>public.kern1.LC_bgr_ka_kern</key>
+	<array>
+		<string>uni043A.loclBGR</string>
+	</array>
+	<key>public.kern1.LC_bgr_o_kern</key>
+	<array>
+		<string>uni044E.loclBGR</string>
+		<string>uni0444.loclBGR</string>
+	</array>
+	<key>public.kern1.LC_bgr_soft_kern</key>
+	<array>
+		<string>uni044C.loclBGR</string>
+		<string>uni044A.loclBGR</string>
+	</array>
+	<key>public.kern1.LC_bgr_u_kern</key>
+	<array>
+		<string>uni0443.loclBGR</string>
+	</array>
+	<key>public.kern1.LC_bgr_zhe_kern</key>
+	<array>
+		<string>uni0436.loclBGR</string>
+	</array>
 	<key>public.kern1.LC_cyr_a_kern</key>
 	<array>
 		<string>uni0430</string>
@@ -211,6 +241,48 @@
 		<string>uni045C</string>
 		<string>uni04C2</string>
 		<string>uni04DD</string>
+		<string>uni0436.cv01</string>
+		<string>uni04C2.cv01</string>
+		<string>uni04DD.cv01</string>
+	</array>
+	<key>public.kern1.LC_grk_ch_kern</key>
+	<array>
+		<string>chi</string>
+	</array>
+	<key>public.kern1.LC_grk_ga_kern</key>
+	<array>
+		<string>gamma</string>
+		<string>nu</string>
+	</array>
+	<key>public.kern1.LC_grk_ka_kern</key>
+	<array>
+		<string>kappa</string>
+	</array>
+	<key>public.kern1.LC_grk_la_kern</key>
+	<array>
+		<string>lambda</string>
+	</array>
+	<key>public.kern1.LC_grk_o_kern</key>
+	<array>
+		<string>omicron</string>
+		<string>rho</string>
+		<string>phi</string>
+		<string>omega</string>
+		<string>delta</string>
+		<string>beta</string>
+		<string>omicrontonos</string>
+		<string>omegatonos</string>
+		<string>uni1F78</string>
+		<string>uni1FE4</string>
+	</array>
+	<key>public.kern1.LC_grk_ta_kern</key>
+	<array>
+		<string>tau</string>
+	</array>
+	<key>public.kern1.LC_grk_ze_kern</key>
+	<array>
+		<string>zeta</string>
+		<string>xi</string>
 	</array>
 	<key>public.kern1.LC_lat_e_kern</key>
 	<array>
@@ -287,6 +359,8 @@
 		<string>uni1ED1</string>
 		<string>uni1ED3</string>
 		<string>uni1ED5</string>
+		<string>ocircumflextilde</string>
+		<string>ocircumflexdotbelow</string>
 	</array>
 	<key>public.kern1.LC_lat_r_kern</key>
 	<array>
@@ -335,6 +409,7 @@
 		<string>uni1E99</string>
 		<string>uni1EF7</string>
 		<string>uni1EF9</string>
+		<string>ygrave</string>
 	</array>
 	<key>public.kern1.LC_lat_z_kern</key>
 	<array>
@@ -388,6 +463,22 @@
 		<string>quoteright</string>
 		<string>quotedblright</string>
 		<string>uni02BC</string>
+	</array>
+	<key>public.kern1.UC_bgr_De_kern</key>
+	<array>
+		<string>uni0414.loclBGR</string>
+	</array>
+	<key>public.kern1.UC_bgr_Ef_kern</key>
+	<array>
+		<string>uni0424.loclBGR</string>
+	</array>
+	<key>public.kern1.UC_bgr_El_kern</key>
+	<array>
+		<string>uni041B.loclBGR</string>
+	</array>
+	<key>public.kern1.UC_bgr_Ka_kern</key>
+	<array>
+		<string>uni041A.loclBGR</string>
 	</array>
 	<key>public.kern1.UC_cyr_A_kern</key>
 	<array>
@@ -463,6 +554,66 @@
 		<string>uni040C</string>
 		<string>uni04C1</string>
 		<string>uni04DC</string>
+		<string>uni0416.cv01</string>
+		<string>uni04C1.cv01</string>
+		<string>uni04DC.cv01</string>
+	</array>
+	<key>public.kern1.UC_grk_Al_kern</key>
+	<array>
+		<string>Alpha</string>
+		<string>Lambda</string>
+		<string>uni0394</string>
+		<string>Alphatonos</string>
+		<string>uni1FB8</string>
+		<string>uni1FB9</string>
+	</array>
+	<key>public.kern1.UC_grk_Ch_kern</key>
+	<array>
+		<string>Chi</string>
+	</array>
+	<key>public.kern1.UC_grk_Ga_kern</key>
+	<array>
+		<string>Gamma</string>
+	</array>
+	<key>public.kern1.UC_grk_Ka_kern</key>
+	<array>
+		<string>Kappa</string>
+	</array>
+	<key>public.kern1.UC_grk_O_kern</key>
+	<array>
+		<string>Omicron</string>
+		<string>Theta</string>
+		<string>Omicrontonos</string>
+	</array>
+	<key>public.kern1.UC_grk_Om_kern</key>
+	<array>
+		<string>Omega</string>
+	</array>
+	<key>public.kern1.UC_grk_Ph_kern</key>
+	<array>
+		<string>Phi</string>
+	</array>
+	<key>public.kern1.UC_grk_Ps_kern</key>
+	<array>
+		<string>Psi</string>
+	</array>
+	<key>public.kern1.UC_grk_Rh_kern</key>
+	<array>
+		<string>Rho</string>
+	</array>
+	<key>public.kern1.UC_grk_Si_kern</key>
+	<array>
+		<string>Sigma</string>
+	</array>
+	<key>public.kern1.UC_grk_Ta_kern</key>
+	<array>
+		<string>Tau</string>
+	</array>
+	<key>public.kern1.UC_grk_Up_kern</key>
+	<array>
+		<string>Upsilon</string>
+		<string>Upsilontonos</string>
+		<string>Upsilondieresis</string>
 	</array>
 	<key>public.kern1.UC_lat_A_kern</key>
 	<array>
@@ -660,6 +811,55 @@
 		<string>uni1E92</string>
 		<string>uni1E94</string>
 	</array>
+	<key>public.kern2.kern_LC_bgr_che</key>
+	<array>
+		<string>uni0447.loclBGR</string>
+	</array>
+	<key>public.kern2.kern_LC_bgr_de</key>
+	<array>
+		<string>uni0434.loclBGR</string>
+	</array>
+	<key>public.kern2.kern_LC_bgr_ef</key>
+	<array>
+		<string>uni0444.loclBGR</string>
+	</array>
+	<key>public.kern2.kern_LC_bgr_el</key>
+	<array>
+		<string>uni043B.loclBGR</string>
+	</array>
+	<key>public.kern2.kern_LC_bgr_en</key>
+	<array>
+		<string>uni0438.loclBGR</string>
+		<string>uni0439.loclBGR</string>
+		<string>uni043F.loclBGR</string>
+		<string>uni0442.loclBGR</string>
+		<string>uni0446.loclBGR</string>
+		<string>uni0448.loclBGR</string>
+		<string>uni0449.loclBGR</string>
+		<string>uni044C.loclBGR</string>
+		<string>uni044B.loclBGR</string>
+		<string>uni045D.loclBGR</string>
+	</array>
+	<key>public.kern2.kern_LC_bgr_ge</key>
+	<array>
+		<string>uni0433.loclBGR</string>
+	</array>
+	<key>public.kern2.kern_LC_bgr_hard</key>
+	<array>
+		<string>uni044A.loclBGR</string>
+	</array>
+	<key>public.kern2.kern_LC_bgr_u</key>
+	<array>
+		<string>uni0443.loclBGR</string>
+	</array>
+	<key>public.kern2.kern_LC_bgr_ze</key>
+	<array>
+		<string>uni0437.loclBGR</string>
+	</array>
+	<key>public.kern2.kern_LC_bgr_zhe</key>
+	<array>
+		<string>uni0436.loclBGR</string>
+	</array>
 	<key>public.kern2.kern_LC_cyr_a</key>
 	<array>
 		<string>uni0430</string>
@@ -758,6 +958,74 @@
 		<string>uni0436</string>
 		<string>uni04C2</string>
 		<string>uni04DD</string>
+		<string>uni0436.cv01</string>
+		<string>uni04C2.cv01</string>
+		<string>uni04DD.cv01</string>
+	</array>
+	<key>public.kern2.kern_LC_grk_ch</key>
+	<array>
+		<string>chi</string>
+	</array>
+	<key>public.kern2.kern_LC_grk_de</key>
+	<array>
+		<string>delta</string>
+	</array>
+	<key>public.kern2.kern_LC_grk_ep</key>
+	<array>
+		<string>epsilon</string>
+		<string>epsilontonos</string>
+	</array>
+	<key>public.kern2.kern_LC_grk_et</key>
+	<array>
+		<string>eta</string>
+	</array>
+	<key>public.kern2.kern_LC_grk_ga</key>
+	<array>
+		<string>gamma</string>
+		<string>nu</string>
+	</array>
+	<key>public.kern2.kern_LC_grk_la</key>
+	<array>
+		<string>lambda</string>
+	</array>
+	<key>public.kern2.kern_LC_grk_o</key>
+	<array>
+		<string>omicron</string>
+		<string>alpha</string>
+		<string>sigma</string>
+		<string>sigma1</string>
+		<string>phi</string>
+		<string>omicrontonos</string>
+	</array>
+	<key>public.kern2.kern_LC_grk_om</key>
+	<array>
+		<string>omega</string>
+		<string>omegatonos</string>
+	</array>
+	<key>public.kern2.kern_LC_grk_pi</key>
+	<array>
+		<string>pi</string>
+	</array>
+	<key>public.kern2.kern_LC_grk_ps</key>
+	<array>
+		<string>psi</string>
+	</array>
+	<key>public.kern2.kern_LC_grk_st</key>
+	<array>
+		<string>iota</string>
+		<string>kappa</string>
+		<string>mu</string>
+		<string>rho</string>
+		<string>uni1FE4</string>
+	</array>
+	<key>public.kern2.kern_LC_grk_ta</key>
+	<array>
+		<string>tau</string>
+	</array>
+	<key>public.kern2.kern_LC_grk_up</key>
+	<array>
+		<string>upsilon</string>
+		<string>upsilondieresis</string>
 	</array>
 	<key>public.kern2.kern_LC_lat_a</key>
 	<array>
@@ -916,6 +1184,7 @@
 		<string>uni1ED1</string>
 		<string>uni1ED3</string>
 		<string>uni1F78</string>
+		<string>ocircumflexdotbelow</string>
 	</array>
 	<key>public.kern2.kern_LC_lat_q</key>
 	<array>
@@ -933,6 +1202,7 @@
 		<string>uni1E65</string>
 		<string>uni1E67</string>
 		<string>uni1E69</string>
+		<string>uni0219</string>
 	</array>
 	<key>public.kern2.kern_LC_lat_t</key>
 	<array>
@@ -967,6 +1237,7 @@
 		<string>utildebelow</string>
 		<string>uni1E77</string>
 		<string>uni1EE7</string>
+		<string>udotbelow</string>
 	</array>
 	<key>public.kern2.kern_LC_lat_v</key>
 	<array>
@@ -1002,6 +1273,7 @@
 		<string>yacute</string>
 		<string>ycircumflex</string>
 		<string>ydieresis</string>
+		<string>ygrave</string>
 	</array>
 	<key>public.kern2.kern_LC_lat_z</key>
 	<array>
@@ -1060,6 +1332,18 @@
 		<string>quoteright</string>
 		<string>quotedblright</string>
 		<string>uni02BC</string>
+	</array>
+	<key>public.kern2.kern_UC_bgr_De</key>
+	<array>
+		<string>uni0414.loclBGR</string>
+	</array>
+	<key>public.kern2.kern_UC_bgr_Ef</key>
+	<array>
+		<string>uni0424.loclBGR</string>
+	</array>
+	<key>public.kern2.kern_UC_bgr_El</key>
+	<array>
+		<string>uni041B.loclBGR</string>
 	</array>
 	<key>public.kern2.kern_UC_cyr_A</key>
 	<array>
@@ -1136,6 +1420,47 @@
 		<string>uni0416</string>
 		<string>uni04C1</string>
 		<string>uni04DC</string>
+		<string>uni0416.cv01</string>
+		<string>uni04C1.cv01</string>
+		<string>uni04DC.cv01</string>
+	</array>
+	<key>public.kern2.kern_UC_grk_Al</key>
+	<array>
+		<string>Alpha</string>
+		<string>Lambda</string>
+		<string>uni0394</string>
+		<string>uni1FB8</string>
+		<string>uni1FB9</string>
+	</array>
+	<key>public.kern2.kern_UC_grk_Ch</key>
+	<array>
+		<string>Chi</string>
+	</array>
+	<key>public.kern2.kern_UC_grk_O</key>
+	<array>
+		<string>Omicron</string>
+		<string>Theta</string>
+	</array>
+	<key>public.kern2.kern_UC_grk_Om</key>
+	<array>
+		<string>Omega</string>
+	</array>
+	<key>public.kern2.kern_UC_grk_Ph</key>
+	<array>
+		<string>Phi</string>
+	</array>
+	<key>public.kern2.kern_UC_grk_Ps</key>
+	<array>
+		<string>Psi</string>
+	</array>
+	<key>public.kern2.kern_UC_grk_Ta</key>
+	<array>
+		<string>Tau</string>
+	</array>
+	<key>public.kern2.kern_UC_grk_Up</key>
+	<array>
+		<string>Upsilon</string>
+		<string>Upsilondieresis</string>
 	</array>
 	<key>public.kern2.kern_UC_lat_A</key>
 	<array>
