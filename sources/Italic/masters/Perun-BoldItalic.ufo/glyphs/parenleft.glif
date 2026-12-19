@@ -52,7 +52,7 @@
   <key>com.fontlab.metricsLeft</key>
   <string>=O</string>
   <key>com.fontlab.metricsRight</key>
-  <string>=C</string>
+  <string>=60</string>
   </dict>
   </lib>
 </glyph>

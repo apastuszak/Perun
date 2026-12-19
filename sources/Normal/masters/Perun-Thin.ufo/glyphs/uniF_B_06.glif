@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniFB06" format="2">
-  <advance width="843"/>
+  <advance width="773"/>
   <unicode hex="FB06"/>
   <outline>
-    <component base="s"/>
+    <component base="s" xOffset="0"/>
     <contour>
       <point x="613" y="73.7953" type="line" smooth="yes"/>
       <point x="613" y="17.7681"/>

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="napostrophe" format="2">
-  <advance width="676"/>
+  <advance width="786"/>
   <unicode hex="0149"/>
-  <anchor x="391" y="580" name="top"/>
-  <anchor x="391" y="-75" name="bottom"/>
+  <anchor x="501" y="580" name="top"/>
+  <anchor x="501" y="-75" name="bottom"/>
   <outline>
-    <component base="uni02BC" xOffset="-70"/>
-    <component base="n" xOffset="99"/>
+    <component base="uni02BC" xOffset="40"/>
+    <component base="n" xOffset="209"/>
   </outline>
   <lib>
   <dict>

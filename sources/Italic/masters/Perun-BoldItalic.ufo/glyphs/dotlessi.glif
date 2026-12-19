@@ -48,9 +48,9 @@
     </array>
   </dict>
   <key>com.fontlab.metricsLeft</key>
-  <string>=30</string>
+  <string>=60</string>
   <key>com.fontlab.metricsRight</key>
-  <string>=30</string>
+  <string>=60</string>
   </dict>
   </lib>
 </glyph>

@@ -50,7 +50,7 @@
     </array>
   </dict>
   <key>com.fontlab.metricsLeft</key>
-  <string>=|C</string>
+  <string>=60</string>
   <key>com.fontlab.metricsRight</key>
   <string>=O</string>
   </dict>

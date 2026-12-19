@@ -1,32 +1,14 @@
 @echo off
+rem Builds all Perun.designspace fonts. Needs: fontmake, skia-pathops and ttfautohint.
+rem Output: autohinted\instance_ttf, instance_otf and variable_ttf, next to this script.
+setlocal
+cd /d "%~dp0"
 
-python3 -m fontmake -i -a -o ttf --overlaps-backend pathops -m Perun.designspace
-python3 -m fontmake -i -a -o otf --overlaps-backend pathops -m Perun.designspace
-python3 -m fontmake -a -o variable -m Perun.designspace
+python3 -m fontmake -i -a -o ttf --overlaps-backend pathops -m Perun.designspace || exit /b 1
+python3 -m fontmake -i -o otf --overlaps-backend pathops -m Perun.designspace || exit /b 1
+python3 -m fontmake -o variable -m Perun.designspace || exit /b 1
 
-python fix-dsig.py .\autohinted\instance_ttf\Perun-Thin.ttf |
-python fix-dsig.py .\autohinted\instance_ttf\Perun-ExtraLight.ttf |
-python fix-dsig.py .\autohinted\instance_ttf\Perun-Light.ttf |
-python fix-dsig.py .\autohinted\instance_ttf\Perun-Regular.ttf |
-python fix-dsig.py .\autohinted\instance_ttf\Perun-Medium.ttf |
-python fix-dsig.py .\autohinted\instance_ttf\Perun-SemiBold.ttf |
-python fix-dsig.py .\autohinted\instance_ttf\Perun-Bold.ttf |
-python fix-dsig.py .\instance_otf\Perun-Thin.otf |
-python fix-dsig.py .\instance_otf\Perun-ExtraLight.otf |
-python fix-dsig.py .\instance_otf\Perun-Light.otf |
-python fix-dsig.py .\instance_otf\Perun-Regular.otf |
-python fix-dsig.py .\instance_otf\Perun-Medium.otf |
-python fix-dsig.py .\instance_otf\Perun-SemiBold.otf |
-python fix-dsig.py .\instance_otf\Perun-Bold.otf |
+rem Remove the unhinted copies of the static TTFs
+if exist instance_ttf rmdir /s /q instance_ttf
 
-python fix-dsig.py .\variable_ttf\Perun-VF.ttf |
-
-move .\autohinted\instance_ttf\*.ttf ..\fonts\ttf\
-move .\instance_otf\*.otf ..\fonts\otf\
-move .\variable_ttf\Perun-VF.ttf ..\fonts\vf\Perun[wght].ttf
-rmdir .\autohinted\instance_ttf\
-rmdir .\autohinted\
-rmdir .\instance_otf\
-rmdir .\variable_ttf\
-python ..\fonts\generate-woff-woff2.py
-exit
+echo Done.

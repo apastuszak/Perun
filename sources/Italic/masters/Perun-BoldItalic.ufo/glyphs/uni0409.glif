@@ -61,7 +61,7 @@
   <key>com.fontlab.metricsLeft</key>
   <string>=uni041B</string>
   <key>com.fontlab.metricsRight</key>
-  <string>=uni042C</string>
+  <string>=35</string>
   <key>com.fontlab.recipe</key>
   <string>uni041B_uni042C</string>
   </dict>
