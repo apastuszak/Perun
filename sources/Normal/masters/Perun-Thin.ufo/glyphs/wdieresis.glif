@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="wdieresis" format="2">
-  <advance width="824"/>
+  <advance width="716"/>
   <unicode hex="1E85"/>
-  <anchor x="392" y="-80" name="bottom"/>
+  <anchor x="354.009" y="-80" name="bottom"/>
   <outline>
     <component base="w"/>
-    <component base="uni0308" xOffset="392"/>
+    <component base="uni0308" xOffset="354.009"/>
   </outline>
   <lib>
   <dict>

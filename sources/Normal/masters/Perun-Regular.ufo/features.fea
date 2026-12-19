@@ -161,19 +161,6 @@ feature ss01 {
 
 
 
-feature liga {
-# Standard Ligatures
-
-#> feature
-  sub f f i by uniFB03;
-  sub f f l by uniFB04;
-  sub f f by uniFB00;
-  sub f i by uniFB01;
-  sub f l by uniFB02;
-  sub longs t by uniFB05;
-  sub s t by uniFB06;
-#< feature
-} liga;
 
 
 
@@ -184,6 +171,13 @@ feature dlig {
 # Discretionary Ligatures
 
 #> feature
+  sub f f i by uniFB03;
+  sub f f l by uniFB04;
+  sub f f by uniFB00;
+  sub f i by uniFB01;
+  sub f l by uniFB02;
+  sub longs t by uniFB05;
+  sub s t by uniFB06;
   sub f f j by f_f_j.dlig;
   sub f j by f_j.dlig;
   sub f t by f_t.dlig;

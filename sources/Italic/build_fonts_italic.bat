@@ -1,7 +1,7 @@
 @echo off
 
-python3 -m fontmake -i -a -o ttf -m Perun-Italic.designspace
-python3 -m fontmake -i -a -o otf -m Perun-Italic.designspace
+python3 -m fontmake -i -a -o ttf --overlaps-backend pathops -m Perun-Italic.designspace
+python3 -m fontmake -i -a -o otf --overlaps-backend pathops -m Perun-Italic.designspace
 python3 -m fontmake -a -o variable -m Perun-Italic.designspace
 
 python fix-dsig.py .\autohinted\instance_ttf\Perun-ThinItalic.ttf |

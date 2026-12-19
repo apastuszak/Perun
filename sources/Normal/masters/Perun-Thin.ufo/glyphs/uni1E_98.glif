@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uni1E98" format="2">
-  <advance width="824"/>
+  <advance width="716"/>
   <unicode hex="1E98"/>
-  <anchor x="392" y="580" name="top"/>
-  <anchor x="392" y="-80" name="bottom"/>
+  <anchor x="354.009" y="580" name="top"/>
+  <anchor x="354.009" y="-80" name="bottom"/>
   <outline>
     <component base="w"/>
-    <component base="uni030A" xOffset="411"/>
+    <component base="uni030A" xOffset="373.009"/>
   </outline>
   <lib>
   <dict>

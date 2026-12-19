@@ -57,8 +57,8 @@
     <contour>
       <point x="90.2386" y="0" type="line"/>
       <point x="110.239" y="0" type="line"/>
-      <point x="207.365" y="499.619" type="line"/>
-      <point x="187.365" y="499.619" type="line"/>
+      <point x="207.439" y="500" type="line"/>
+      <point x="187.439" y="500" type="line"/>
     </contour>
   </outline>
   <guideline angle="79.021" x="429.966" y="0"/>

@@ -187,8 +187,11 @@ feature cv01 {
 
 
 
-feature liga {
-# Standard Ligatures
+
+
+
+feature dlig {
+# Discretionary Ligatures
 
 #> feature
   sub f f i by uniFB03;
@@ -198,15 +201,6 @@ feature liga {
   sub f l by uniFB02;
   sub longs t by uniFB05;
   sub s t by uniFB06;
-#< feature
-} liga;
-
-
-
-feature dlig {
-# Discretionary Ligatures
-
-#> feature
   sub f f j by f_f_j.dlig;
   sub f j by f_j.dlig;
   sub f t by f_t.dlig;

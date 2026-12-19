@@ -3,24 +3,24 @@
   <advance width="711"/>
   <outline>
     <contour>
-      <point x="15.794" y="74.866" type="line"/>
-      <point x="127.724" y="74.7842" type="line"/>
-      <point x="408.446" y="603.373" type="line"/>
-      <point x="400.788" y="603.373" type="line"/>
-      <point x="476.016" y="74.7842" type="line"/>
-      <point x="586.413" y="74.869" type="line"/>
-      <point x="481.79" y="722" type="line"/>
-      <point x="371.556" y="722" type="line"/>
+      <point x="85.965" y="74.866" type="line"/>
+      <point x="197.895" y="74.7842" type="line"/>
+      <point x="478.617" y="603.373" type="line"/>
+      <point x="470.959" y="603.373" type="line"/>
+      <point x="546.187" y="74.7842" type="line"/>
+      <point x="656.584" y="74.869" type="line"/>
+      <point x="551.961" y="722" type="line"/>
+      <point x="441.727" y="722" type="line"/>
     </contour>
     <contour>
-      <point x="-81.2722" y="-160" type="line"/>
-      <point x="18.7278" y="-160" type="line"/>
-      <point x="49.8287" y="0" type="line"/>
-      <point x="520.829" y="0" type="line"/>
-      <point x="489.728" y="-160" type="line"/>
-      <point x="589.728" y="-160" type="line"/>
-      <point x="638.129" y="89" type="line"/>
-      <point x="-32.8715" y="89" type="line"/>
+      <point x="-11.101" y="-160" type="line"/>
+      <point x="88.899" y="-160" type="line"/>
+      <point x="120" y="0" type="line"/>
+      <point x="591" y="0" type="line"/>
+      <point x="559.899" y="-160" type="line"/>
+      <point x="659.899" y="-160" type="line"/>
+      <point x="708.3" y="89" type="line"/>
+      <point x="37.3" y="89" type="line"/>
     </contour>
   </outline>
   <guideline angle="90" x="357" y="0"/>

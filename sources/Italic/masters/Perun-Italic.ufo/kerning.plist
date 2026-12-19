@@ -7,6 +7,17 @@
     <key>nu</key>
     <integer>-25</integer>
   </dict>
+  <key>Lcaron</key>
+  <dict>
+    <key>public.kern2.kern_UC_lat_T</key>
+    <integer>0</integer>
+    <key>public.kern2.kern_UC_lat_V</key>
+    <integer>0</integer>
+    <key>public.kern2.kern_UC_lat_W</key>
+    <integer>0</integer>
+    <key>public.kern2.kern_UC_lat_Y</key>
+    <integer>0</integer>
+  </dict>
   <key>Q</key>
   <dict>
     <key>public.kern2.kern_UC_lat_T</key>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uni040C.cv01" format="2">
-  <advance width="635"/>
+  <advance width="649"/>
   <outline>
     <component base="uni041A"/>
     <component base="uni0301" xOffset="318" yOffset="222"/>

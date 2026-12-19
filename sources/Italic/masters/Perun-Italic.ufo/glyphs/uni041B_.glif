@@ -1,37 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uni041B" format="2">
-  <advance width="633"/>
+  <advance width="703"/>
   <unicode hex="041B"/>
   <outline>
     <contour>
-      <point x="-54.8306" y="1.8989" type="line"/>
-      <point x="-41.9839" y="-4.0337"/>
-      <point x="-22.5606" y="-7"/>
-      <point x="-3.56057" y="-7" type="curve" smooth="yes"/>
-      <point x="118.059" y="-7"/>
-      <point x="193.202" y="106.15"/>
-      <point x="261.09" y="392.438" type="curve" smooth="yes"/>
-      <point x="339.142" y="722" type="line"/>
-      <point x="235.049" y="722" type="line"/>
-      <point x="164.747" y="416.395" type="line" smooth="yes"/>
-      <point x="103.477" y="150.343"/>
-      <point x="69.1146" y="81"/>
-      <point x="-2.8223" y="81" type="curve" smooth="yes"/>
-      <point x="-11.4534" y="81"/>
-      <point x="-28.2593" y="81.9982"/>
-      <point x="-38.2891" y="86.9892" type="curve"/>
+      <point x="15.369" y="1.8989" type="line"/>
+      <point x="28.216" y="-4.0337"/>
+      <point x="47.639" y="-7"/>
+      <point x="66.639" y="-7" type="curve" smooth="yes"/>
+      <point x="188.259" y="-7"/>
+      <point x="263.402" y="106.15"/>
+      <point x="331.29" y="392.438" type="curve" smooth="yes"/>
+      <point x="409.342" y="722" type="line"/>
+      <point x="305.249" y="722" type="line"/>
+      <point x="234.947" y="416.395" type="line" smooth="yes"/>
+      <point x="173.677" y="150.343"/>
+      <point x="139.314" y="81"/>
+      <point x="67.377" y="81" type="curve" smooth="yes"/>
+      <point x="58.746" y="81"/>
+      <point x="41.94" y="81.9982"/>
+      <point x="31.911" y="86.9892" type="curve"/>
     </contour>
     <contour>
-      <point x="462.785" y="-0.0787" type="line"/>
-      <point x="562.785" y="-0.0787" type="line"/>
-      <point x="703.157" y="722" type="line"/>
-      <point x="603.214" y="722.293" type="line"/>
+      <point x="532.985" y="-0.0787" type="line"/>
+      <point x="632.985" y="-0.0787" type="line"/>
+      <point x="773.357" y="722" type="line"/>
+      <point x="673.414" y="722.293" type="line"/>
     </contour>
     <contour>
-      <point x="224.195" y="635" type="line"/>
-      <point x="629.711" y="635" type="line"/>
-      <point x="629.711" y="722" type="line"/>
-      <point x="245.049" y="722" type="line"/>
+      <point x="294.395" y="635" type="line"/>
+      <point x="699.911" y="635" type="line"/>
+      <point x="699.911" y="722" type="line"/>
+      <point x="315.249" y="722" type="line"/>
     </contour>
   </outline>
   <guideline angle="87.5586" x="255" y="394"/>
