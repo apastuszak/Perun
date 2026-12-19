@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="iotadieresis" format="2">
-  <advance width="279"/>
+  <advance width="317"/>
   <unicode hex="03CA"/>
   <outline>
-    <component base="iota"/>
-    <component base="uni0308" xOffset="241"/>
+    <component base="iota" xOffset="37.958"/>
+    <component base="uni0308" xOffset="278.958"/>
   </outline>
   <lib>
   <dict>

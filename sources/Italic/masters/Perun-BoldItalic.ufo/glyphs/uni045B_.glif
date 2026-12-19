@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uni045B" format="2">
-  <advance width="578"/>
+  <advance width="606"/>
   <unicode hex="045B"/>
   <outline>
-    <component base="h" xOffset="-3.8147e-06"/>
-    <component base="macron" xOffset="-63.1566" yOffset="-71.8639"/>
+    <component base="h" xOffset="28.221"/>
+    <component base="macron" xOffset="-34.935" yOffset="-71.8639"/>
   </outline>
   <lib>
   <dict>

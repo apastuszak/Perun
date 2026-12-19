@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="Iotadieresis" format="2">
-  <advance width="251"/>
+  <advance width="330"/>
   <unicode hex="03AA"/>
-  <anchor x="201" y="0" name="ogonekUC"/>
-  <anchor x="108" y="-80" name="bottom"/>
+  <anchor x="251.36" y="0" name="ogonekUC"/>
+  <anchor x="158.36" y="-80" name="bottom"/>
   <outline>
-    <component base="Iota"/>
-    <component base="uni0308" xOffset="289" yOffset="217"/>
+    <component base="Iota" xOffset="50.36"/>
+    <component base="uni0308" xOffset="339.36" yOffset="217"/>
   </outline>
   <lib>
   <dict>

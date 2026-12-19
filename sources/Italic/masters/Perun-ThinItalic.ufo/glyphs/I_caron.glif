@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="Icaron" format="2">
-  <advance width="223"/>
+  <advance width="270"/>
   <unicode hex="01CF"/>
-  <anchor x="123" y="0" name="ogonekUC"/>
-  <anchor x="96" y="-80" name="bottom"/>
+  <anchor x="146.172" y="0" name="ogonekUC"/>
+  <anchor x="119.172" y="-80" name="bottom"/>
   <outline>
-    <component base="I"/>
-    <component base="uni030C" xOffset="266" yOffset="217"/>
+    <component base="I" xOffset="23.172"/>
+    <component base="uni030C" xOffset="282.966" yOffset="217"/>
   </outline>
   <lib>
   <dict>

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="iotadieresistonos" format="2">
-  <advance width="320"/>
+  <advance width="411"/>
   <unicode hex="0390"/>
   <outline>
-    <component base="iota" xOffset="41.0012"/>
-    <component base="dieresistonos" xOffset="-61.2434" yOffset="120"/>
+    <component base="iota" xOffset="90.181"/>
+    <component base="dieresistonos" xOffset="-12.063" yOffset="120"/>
   </outline>
   <guideline angle="0" x="0" y="620"/>
   <lib>

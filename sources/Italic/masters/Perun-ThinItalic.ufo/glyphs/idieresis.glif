@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="idieresis" format="2">
-  <advance width="221"/>
+  <advance width="172"/>
   <unicode hex="00EF"/>
-  <anchor x="120" y="0" name="ogonekLC"/>
-  <anchor x="94" y="-80" name="bottom"/>
+  <anchor x="95.591" y="0" name="ogonekLC"/>
+  <anchor x="69.591" y="-80" name="bottom"/>
   <outline>
-    <component base="dotlessi"/>
-    <component base="uni0308" xOffset="223"/>
+    <component base="dotlessi" xOffset="5.996"/>
+    <component base="uni0308" xOffset="215.458"/>
   </outline>
   <lib>
   <dict>

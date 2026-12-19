@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="jcircumflex" format="2">
-  <advance width="196"/>
+  <advance width="242"/>
   <unicode hex="0135"/>
   <outline>
-    <component base="dotlessj"/>
-    <component base="uni0302" xOffset="106"/>
+    <component base="dotlessj" xOffset="14.5"/>
+    <component base="uni0302" xOffset="120.5"/>
   </outline>
   <lib>
   <dict>

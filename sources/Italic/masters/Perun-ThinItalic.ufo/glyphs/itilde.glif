@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="itilde" format="2">
-  <advance width="221"/>
+  <advance width="302"/>
   <unicode hex="0129"/>
-  <anchor x="120" y="0" name="ogonekLC"/>
-  <anchor x="94" y="-80" name="bottom"/>
+  <anchor x="160.726" y="0" name="ogonekLC"/>
+  <anchor x="134.726" y="-80" name="bottom"/>
   <outline>
-    <component base="dotlessi"/>
-    <component base="uni0303" xOffset="223"/>
+    <component base="dotlessi" xOffset="71.131"/>
+    <component base="uni0303" xOffset="278.086"/>
   </outline>
   <lib>
   <dict>

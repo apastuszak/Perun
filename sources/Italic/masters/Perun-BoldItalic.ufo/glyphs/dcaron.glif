@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="dcaron" format="2">
-  <advance width="845"/>
+  <advance width="919"/>
   <unicode hex="010F"/>
   <anchor x="438.225" y="748" name="top"/>
   <anchor x="307" y="-50" name="b.commabelow"/>
   <anchor x="289" y="-57" name="bottom"/>
   <outline>
-    <component base="d" xOffset="-0.419438"/>
+    <component base="d" xOffset="-0.419"/>
     <component base="caron.alt" xOffset="673"/>
   </outline>
   <lib>

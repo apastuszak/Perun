@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="jcaron" format="2">
-  <advance width="198"/>
+  <advance width="330"/>
   <unicode hex="01F0"/>
   <outline>
-    <component base="dotlessj"/>
-    <component base="uni030C" xOffset="209"/>
+    <component base="dotlessj" xOffset="63.229"/>
+    <component base="uni030C" xOffset="272.229"/>
   </outline>
   <lib>
   <dict>

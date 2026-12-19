@@ -5,7 +5,7 @@
   <anchor x="110" y="797" name="top"/>
   <anchor x="110" y="-80" name="bottom"/>
   <outline>
-    <component base="l"/>
+    <component base="l" xOffset="0"/>
     <component base="caron.alt" xOffset="170"/>
   </outline>
   <lib>

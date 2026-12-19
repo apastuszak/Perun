@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="dotlessi" format="2">
-  <advance width="221"/>
+  <advance width="160"/>
   <unicode hex="0131"/>
-  <anchor x="223" y="580" name="top"/>
-  <anchor x="120" y="0" name="ogonekLC"/>
-  <anchor x="94" y="-80" name="bottom"/>
+  <anchor x="192.595" y="580" name="top"/>
+  <anchor x="89.595" y="0" name="ogonekLC"/>
+  <anchor x="63.595" y="-80" name="bottom"/>
   <outline>
     <contour>
-      <point x="100.405" y="0" type="line"/>
-      <point x="120.405" y="0" type="line"/>
-      <point x="217.605" y="500" type="line"/>
-      <point x="197.605" y="500" type="line"/>
+      <point x="70" y="0" type="line"/>
+      <point x="90" y="0" type="line"/>
+      <point x="187.2" y="500" type="line"/>
+      <point x="167.2" y="500" type="line"/>
     </contour>
   </outline>
   <guideline angle="90" x="159" y="0"/>

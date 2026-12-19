@@ -5,7 +5,7 @@
   <anchor x="196" y="0" name="ogonekLC"/>
   <anchor x="117" y="-80" name="bottom"/>
   <outline>
-    <component base="dotlessi" xOffset="30"/>
+    <component base="dotlessi" xOffset="0.405"/>
     <component base="uni0307" xOffset="246"/>
   </outline>
   <lib>

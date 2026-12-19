@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="ibreve" format="2">
-  <advance width="256"/>
+  <advance width="330"/>
   <unicode hex="012D"/>
-  <anchor x="162" y="0" name="ogonekLC"/>
-  <anchor x="128" y="-57" name="bottom"/>
+  <anchor x="198.5" y="0" name="ogonekLC"/>
+  <anchor x="164.5" y="-57" name="bottom"/>
   <outline>
-    <component base="dotlessi"/>
-    <component base="uni0306" xOffset="128"/>
+    <component base="dotlessi" xOffset="36.5"/>
+    <component base="uni0306" xOffset="164.5"/>
   </outline>
   <lib>
   <dict>

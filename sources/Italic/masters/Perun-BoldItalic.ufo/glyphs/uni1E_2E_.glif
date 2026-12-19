@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uni1E2E" format="2">
-  <advance width="291"/>
+  <advance width="515"/>
   <unicode hex="1E2E"/>
-  <anchor x="221" y="0" name="ogonekUC"/>
-  <anchor x="128" y="-80" name="bottom"/>
+  <anchor x="332.621" y="0" name="ogonekUC"/>
+  <anchor x="239.621" y="-80" name="bottom"/>
   <outline>
-    <component base="I"/>
-    <component base="uni03080301" xOffset="299" yOffset="217"/>
+    <component base="I" xOffset="111.621"/>
+    <component base="uni03080301" xOffset="331.585" yOffset="217"/>
   </outline>
   <lib>
   <dict>

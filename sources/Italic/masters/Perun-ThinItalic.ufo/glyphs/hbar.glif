@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="hbar" format="2">
-  <advance width="583"/>
+  <advance width="565"/>
   <unicode hex="0127"/>
   <outline>
-    <component base="h" xOffset="-0.999994"/>
+    <component base="h" xOffset="30.171"/>
     <contour>
-      <point x="93.5131" y="590" type="line"/>
-      <point x="458.513" y="590" type="line"/>
-      <point x="462.401" y="610" type="line"/>
-      <point x="97.4007" y="610" type="line"/>
+      <point x="124.684" y="590" type="line"/>
+      <point x="489.684" y="590" type="line"/>
+      <point x="493.572" y="610" type="line"/>
+      <point x="128.572" y="610" type="line"/>
     </contour>
   </outline>
   <lib>

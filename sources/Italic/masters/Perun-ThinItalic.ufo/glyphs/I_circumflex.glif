@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="Icircumflex" format="2">
-  <advance width="223"/>
+  <advance width="270"/>
   <unicode hex="00CE"/>
-  <anchor x="123" y="0" name="ogonekUC"/>
-  <anchor x="96" y="-80" name="bottom"/>
+  <anchor x="146.941" y="0" name="ogonekUC"/>
+  <anchor x="119.941" y="-80" name="bottom"/>
   <outline>
-    <component base="I"/>
-    <component base="uni0302" xOffset="266" yOffset="217"/>
+    <component base="I" xOffset="23.941"/>
+    <component base="uni0302" xOffset="289.941" yOffset="217"/>
   </outline>
   <lib>
   <dict>

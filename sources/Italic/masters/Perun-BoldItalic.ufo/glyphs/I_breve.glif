@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="Ibreve" format="2">
-  <advance width="291"/>
+  <advance width="330"/>
   <unicode hex="012C"/>
-  <anchor x="221" y="0" name="ogonekUC"/>
-  <anchor x="128" y="-80" name="bottom"/>
+  <anchor x="240.173" y="0" name="ogonekUC"/>
+  <anchor x="147.173" y="-80" name="bottom"/>
   <outline>
-    <component base="I"/>
-    <component base="uni0306" xOffset="299" yOffset="217"/>
+    <component base="I" xOffset="19.173"/>
+    <component base="uni0306" xOffset="330.756" yOffset="217"/>
   </outline>
   <lib>
   <dict>
