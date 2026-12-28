@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<designspace format="4.0">
+<designspace format="5.0">
  <axes>
   <axis maximum="700" name="weight" default="400" minimum="100" tag="wght">
    <labelname xml:lang="en">Weight</labelname>
@@ -66,4 +66,28 @@
    </location>
   </instance>
  </instances>
+ <variable-fonts>
+  <variable-font name="Perun-VF" filename="Perun-VF.ttf">
+   <axis-subsets>
+    <axis-subset name="weight"/>
+   </axis-subsets>
+   <lib>
+    <dict>
+     <key>public.fontInfo</key>
+     <dict>
+      <key>familyName</key>
+      <string>Perun Variable</string>
+      <key>styleMapFamilyName</key>
+      <string>Perun Variable</string>
+      <key>openTypeNamePreferredFamilyName</key>
+      <string>Perun Variable</string>
+      <key>postscriptFontName</key>
+      <string>PerunVariable-Regular</string>
+      <key>postscriptFullName</key>
+      <string>Perun Variable Regular</string>
+     </dict>
+    </dict>
+   </lib>
+  </variable-font>
+ </variable-fonts>
 </designspace>
